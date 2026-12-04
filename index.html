@@ -6,7 +6,8 @@
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
     <link rel="stylesheet" href="Styles/styles.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;700&display=swap">
-    <title>Your Name - Portfolio</title>
+    <title>Chamalshan Munasinghe - Portfolio</title>
+    <script src="data/works.js"></script>
     <script src="main.js"></script>
     <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
@@ -17,7 +18,7 @@
 
     <nav class="navbar navbar-expand-lg navbar-light bg-light">
         <a class="navbar-brand" href="#">
-            <img src="Resources/Logo.png" alt="Your Logo" height="50">
+            <img src="Resources/Logo.png" alt="Chamalshan logo" height="50">
         </a>
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
@@ -51,10 +52,10 @@
                     MUNASINGHE
                 </h1>
                 <p>
-                    a Developer, Graphic Desinger
+                    a Developer, Graphic Designer
                 </p>
                 <div class="btn-con">
-                    <button class="talk-btn">
+                    <button class="talk-btn" data-goto="contact">
                         <span class="btn-text">Let's Talk</span>
                     </button>
                 </div>
@@ -67,9 +68,55 @@
         </div>
     </section>
 
-    <section id="about">
-        <h2>Welcome to My About</h2>
-        <p>This is the homepage of your portfolio. Feel free to add content and customize it according to your needs.</p>
+    <section id="about" class="page-section">
+        <div class="section-inner">
+            <h2>About Me</h2>
+            <p class="lead-text">TODO: short bio (from LinkedIn).</p>
+            <div class="row">
+                <div class="col-md-6">
+                    <h3>Experience</h3>
+                    <ul class="timeline" id="experience-list">
+                        <li>TODO: role, company, dates</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h3>Education</h3>
+                    <ul class="timeline" id="education-list">
+                        <li>TODO: degree, institution, years</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="page-section">
+        <div class="section-inner">
+            <h2>Services</h2>
+            <div class="card-grid">
+                <div class="card-item"><h3>Graphic Design</h3><p>TODO: describe (logos, branding, social media, print).</p></div>
+                <div class="card-item"><h3>Web Development</h3><p>TODO: describe (stack, types of sites).</p></div>
+                <div class="card-item"><h3>UI Design</h3><p>TODO: confirm this applies.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="page-section">
+        <div class="section-inner">
+            <h2>Works</h2>
+            <div class="card-grid" id="works-grid"></div>
+        </div>
+    </section>
+
+    <section id="contact" class="page-section">
+        <div class="section-inner">
+            <h2>Contact</h2>
+            <p class="lead-text">TODO: short call to action.</p>
+            <ul class="contact-list" id="contact-list">
+                <li>Email: TODO</li>
+                <li>LinkedIn: TODO</li>
+                <li>Behance: TODO</li>
+            </ul>
+        </div>
     </section>
 </body>
 </html>
